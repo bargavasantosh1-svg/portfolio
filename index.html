@@ -1,1891 +1,331 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-mode="software">
 <head>
-
-    <!-- ==========================================
-                    META TAGS
-    =========================================== -->
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Kandregula Bargava | Software & Game Developer</title>
-
-    <meta name="description"
-        content="Official Portfolio of Kandregula Bargava - Software Developer, Web Developer and Aspiring Game Developer.">
-
-    <meta name="keywords"
-        content="Portfolio, Software Developer, Game Developer, AI, Machine Learning, Unity, React, NodeJS, Python">
-
-    <meta name="author"
-        content="Kandregula Bargava">
-
-    <link rel="icon" href="favicon.ico">
-
-    <!-- ==========================================
-                    GOOGLE FONTS
-    =========================================== -->
-
-    <link rel="preconnect"
-        href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- ==========================================
-                    FONT AWESOME
-    =========================================== -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- ==========================================
-                    CSS
-    =========================================== -->
-
-    <link rel="stylesheet"
-        href="style.css">
-
+    <title>Kandregula Bargava | Portfolio</title>
+    <meta name="description" content="Kandregula Bargava — Software, Artificial Intelligence and Game Development portfolio.">
+    <meta name="theme-color" content="#09090b">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
 
-   
-
-    <!-- ==========================================
-                SCROLL PROGRESS BAR
-    =========================================== -->
-
-    <div id="progressBar"></div>
-
-    <!-- ==========================================
-                CURSOR GLOW
-    =========================================== -->
-
-    <div class="cursor-glow"></div>
-
-    <!-- ==========================================
-                BACK TO TOP
-    =========================================== -->
-
-    <button id="backToTop">
-
-        <i class="fa-solid fa-arrow-up"></i>
-
-    </button>
-
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
-
-    <header id="header">
-
+    <header class="header">
         <nav class="navbar">
-
-            <div class="logo">
-
-                <a href="#home">
-
-                    KB
-
-                </a>
-
+            <a href="#home" class="logo" aria-label="Home">KB<span>.</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#resume">Resume</a>
             </div>
-
-            <ul class="nav-links">
-
-                <li><a href="#home" class="active">Home</a></li>
-
-                <li><a href="#about">About</a></li>
-
-                <li><a href="#education">Education</a></li>
-
-                <li><a href="#skills">Skills</a></li>
-
-                <li><a href="#projects">Projects</a></li>
-
-                <li><a href="#achievements">Achievements</a></li>
-
-                <li><a href="#certificates">Certificates</a></li>
-
-                <li><a href="#resume">Resume</a></li>
-
-                <li><a href="#contact">Contact</a></li>
-
-            </ul>
-
-            <div class="menu-btn">
-
-                <i class="fa-solid fa-bars"></i>
-
-            </div>
-
+            <a href="#connect" class="nav-contact">
+                Let's Connect <span>↗</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
         </nav>
-
     </header>
 
-    <!-- ==========================================
-                    HERO SECTION
-    =========================================== -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-ambient"></div>
+            <div class="hero-grid"></div>
+            <div class="scene" id="heroScene" aria-hidden="true"></div>
 
-    <section id="home" class="hero">
-
-        <div class="hero-overlay"></div>
-
-        <div class="hero-background">
-
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </div>
-
-        <div class="hero-container">
-
-            <div class="hero-content">
-
-                <p class="hero-tag">
-
-                    SOFTWARE DEVELOPER • GAME DEVELOPER
-
-                </p>
-
-                <h1>
-
-                    Kandregula
-
-                    <span>Bargava</span>
-
-                </h1>
-
-                <h2>
-
-                    <span id="typing-text"></span>
-
-                </h2>
-
-                <p class="hero-description">
-
-                    Passionate Software and Game Developer pursuing a Bachelor of
-                    Technology in Artificial Intelligence & Data Science.
-                    I enjoy building real-world software applications,
-                    AI-powered solutions, and interactive games while
-                    continuously improving my technical skills through
-                    academic projects, hackathons, and hands-on learning.
-
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects"
-                        class="primary-btn">
-
-                        Explore Projects
-
-                    </a>
-
-                    <a href="#resume"
-                        class="secondary-btn">
-
-                        Download Resume
-
-                    </a>
-
-                </div>
-
-                <div class="hero-contact">
-
-                    <div>
-
-                        <i class="fa-solid fa-location-dot"></i>
-
-                        Telangana, India
-
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <div class="mode-switch" role="group" aria-label="Portfolio category">
+                        <button class="mode-btn active" data-mode="software" aria-pressed="true">
+                            <span class="mode-dot"></span>
+                            Software &amp; AI
+                        </button>
+                        <button class="mode-btn" data-mode="gaming" aria-pressed="false">
+                            <span class="mode-dot"></span>
+                            Gaming
+                        </button>
                     </div>
 
-                    <div>
-
-                        <i class="fa-solid fa-phone"></i>
-
-                        +91 9063357541
-
-                    </div>
-
-                    <div>
-
-                        <i class="fa-solid fa-envelope"></i>
-
-                        bargavasantosh1@gmail.com
-
-                    </div>
-
-                </div>
-
-<div class="social-icons">
-
-    <!-- GitHub -->
-    <a href="https://github.com/bargavasantosh1-svg" target="_blank">
-        <i class="fab fa-github"></i>
-    </a>
-
-    <!-- LinkedIn -->
-    <a href="https://linkedin.com/in/kandregula-bargava/" target="_blank">
-        <i class="fab fa-linkedin"></i>
-    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="scroll-indicator">
-
-            <span></span>
-
-        </div>
-
-    </section>
-
-    <!-- ==========================================
-                    ABOUT
-    =========================================== -->
-
-    <section id="about">
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <span>ABOUT ME</span>
-
-                <h2>
-
-                    Turning Ideas Into Software &
-                    Interactive Experiences
-
-                </h2>
-
-            </div>
-
-            <div class="about-wrapper">
-                                <!-- Left Content -->
-
-                <div class="about-content">
-
-                    <h3>
-
-                        Who Am I?
-
-                    </h3>
-
-                    <p>
-
-                        Hello! I'm <strong>Kandregula Bargava</strong>, an aspiring
-                        <strong>Software Developer</strong> and
-                        <strong>Game Developer</strong> currently pursuing a
-                        Bachelor of Technology in
-                        <strong>Artificial Intelligence & Data Science</strong>
-                        at Vignan Institute of Technology and Science.
-
-                    </p>
-
-                    <p>
-
-                        I enjoy transforming ideas into real-world applications,
-                        whether it's developing AI-powered web platforms,
-                        building scalable software, or creating interactive
-                        gameplay experiences using Unity.
-
-                    </p>
-
-                    <p>
-
-                        Alongside my academic journey, I continuously improve my
-                        knowledge in Full Stack Development, Artificial
-                        Intelligence, Game Programming, and Game Testing while
-                        participating in hackathons and personal development
-                        projects.
-
-                    </p>
-
-                    <p>
-
-                        My goal is to begin my professional career where I can
-                        contribute to impactful software and gaming projects,
-                        collaborate with talented teams, and keep learning new
-                        technologies every day.
-
-                    </p>
-
-                </div>
-
-                <!-- Right Cards -->
-
-                <div class="about-cards">
-
-                    <div class="about-card">
-
-                        <i class="fa-solid fa-code"></i>
-
-                        <h3>
-
-                            Software Development
-
-                        </h3>
-
-                        <p>
-
-                            Passionate about developing AI-powered applications,
-                            responsive web solutions, and scalable software.
-
-                        </p>
-
-                    </div>
-
-                    <div class="about-card">
-
-                        <i class="fa-solid fa-gamepad"></i>
-
-                        <h3>
-
-                            Game Development
-
-                        </h3>
-
-                        <p>
-
-                            Exploring Unity, gameplay programming,
-                            game mechanics, and interactive player experiences.
-
-                        </p>
-
-                    </div>
-
-                    <div class="about-card">
-
-                        <i class="fa-solid fa-brain"></i>
-
-                        <h3>
-
-                            Artificial Intelligence
-
-                        </h3>
-
-                        <p>
-
-                            Interested in Machine Learning, intelligent systems,
-                            and solving real-world problems using AI.
-
-                        </p>
-
-                    </div>
-
-                    <div class="about-card">
-
-                        <i class="fa-solid fa-lightbulb"></i>
-
-                        <h3>
-
-                            Continuous Learning
-
-                        </h3>
-
-                        <p>
-
-                            Always learning modern technologies,
-                            improving problem-solving skills,
-                            and building practical projects.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- ==========================================
-                    EDUCATION
-    =========================================== -->
-
-   <section id="education">
-
-    <div class="container">
-
-        <div class="section-title">
-            <span>EDUCATION</span>
-            <h2>Academic Journey</h2>
-        </div>
-
-        <!-- B.Tech -->
-        <div class="education-card">
-            <div class="education-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-
-            <div class="education-content">
-                <h3>Bachelor of Technology (B.Tech)</h3>
-                <h4>Artificial Intelligence & Data Science</h4>
-                <p>Vignan Institute of Technology and Science</p>
-                <span>2023 – Present</span>
-            </div>
-        </div>
-
-        <!-- Intermediate -->
-        <div class="education-card">
-            <div class="education-icon">
-                <i class="fa-solid fa-school"></i>
-            </div>
-
-            <div class="education-content">
-                <h3>Intermediate (12th)</h3>
-                <h4>MPC</h4>
-                <p>Vaaradhi Vidyapeeth Junior College</p>
-                <span>2021 – 2023</span>
-            </div>
-        </div>
-
-        <!-- SSC -->
-        <div class="education-card">
-            <div class="education-icon">
-                <i class="fa-solid fa-book-open"></i>
-            </div>
-
-            <div class="education-content">
-                <h3>Secondary School Certificate (SSC)</h3>
-                <h4>10th Standard</h4>
-                <p>Bhashyam High School</p>
-                <span>Completed in 2021</span>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-    <!-- ==========================================
-                    SKILLS
-    =========================================== -->
-
-    <section id="skills">
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <span>SKILLS</span>
-
-                <h2>
-
-                    Technical Expertise
-
-                </h2>
-
-            </div>
-
-            <div class="skills-grid">
-
-                <!-- Programming Languages -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-code"></i>
-
-                    <h3>
-
-                        Programming Languages
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Python</span>
-
-                        <span>Java</span>
-
-                        <span>C</span>
-
-                        <span>C#</span>
-
-                        <span>JavaScript</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Frontend -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-laptop-code"></i>
-
-                    <h3>
-
-                        Frontend
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>HTML5</span>
-
-                        <span>CSS3</span>
-
-                        <span>React.js</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Backend -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-server"></i>
-
-                    <h3>
-
-                        Backend
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Node.js</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Database -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-database"></i>
-
-                    <h3>
-
-                        Database
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>MongoDB</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Artificial Intelligence -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-robot"></i>
-
-                    <h3>
-
-                        Artificial Intelligence
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Machine Learning</span>
-
-                        <span>Deep Learning</span>
-
-                        <span>AI Applications</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Game Development -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-gamepad"></i>
-
-                    <h3>
-
-                        Game Development
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Unity Hub</span>
-
-                        <span>Unity Engine</span>
-
-                        <span>Game Programming</span>
-
-                        <span>Game Testing</span>
-
-                        <span>Gameplay Analysis</span>
-
-                        <span>Level Design</span>
-
-                        <span>Game Storytelling</span>
-
-                    </div>
-
-                </div>
-                <!-- Tools -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-toolbox"></i>
-
-                    <h3>
-
-                        Development Tools
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Git</span>
-
-                        <span>GitHub</span>
-
-                        <span>VS Code</span>
-
-                        <span>Visual Studio</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Core Concepts -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-layer-group"></i>
-
-                    <h3>
-
-                        Core Concepts
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Object-Oriented Programming</span>
-
-                        <span>Data Structures</span>
-
-                        <span>Problem Solving</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Areas of Interest -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-compass"></i>
-
-                    <h3>
-
-                        Areas of Interest
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Game Development</span>
-
-                        <span>Game Programming</span>
-
-                        <span>Game Story Design</span>
-
-                        <span>Storytelling</span>
-
-                        <span>Game Testing</span>
-
-                        <span>Quality Assurance</span>
-
-                        <span>Game Mechanics</span>
-
-                        <span>Level Design</span>
-
-                    </div>
-
-                </div>
-
-                <!-- Soft Skills -->
-
-                <div class="skill-card">
-
-                    <i class="fa-solid fa-users"></i>
-
-                    <h3>
-
-                        Soft Skills
-
-                    </h3>
-
-                    <div class="skill-tags">
-
-                        <span>Problem Solving</span>
-
-                        <span>Communication</span>
-
-                        <span>Team Collaboration</span>
-
-                        <span>Quick Learner</span>
-
-                        <span>Adaptability</span>
-
-                        <span>Attention to Detail</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-<!-- ==========================================
-                PROJECTS
-=========================================== -->
-
-<section id="projects">
-
-<div class="container">
-
-
-<div class="section-title">
-
-<span>MY WORK</span>
-
-<h2>
-Featured Projects
-</h2>
-
-<p>
-A collection of software and game development projects
-showcasing my technical skills, creativity,
-and passion for building practical solutions.
-</p>
-
-</div>
-
-
-
-<!-- Project Category Buttons -->
-
-<div class="project-tabs">
-
-
-<button class="tab-btn"
-onclick="showProjects('software')">
-
-<i class="fa-solid fa-laptop-code"></i>
-
-Software
-
-</button>
-
-
-
-<button class="tab-btn"
-onclick="showProjects('gaming')">
-
-<i class="fa-solid fa-gamepad"></i>
-
-Gaming
-
-</button>
-
-
-</div>
-
-
-
-
-<!-- ===========================
-        SOFTWARE PROJECTS
-=========================== -->
-
-<div class="project-content" id="software">
-
-<div class="project-grid">
-
-<!-- SOFTWARE PROJECT -->
-
-<div class="project-card featured">
-
-<div class="project-status">
-
-<span class="status completed">
-<i class="fa-solid fa-check"></i>
-Completed
-</span>
-
-</div>
-
-<h3>AI Vacancy Prediction System</h3>
-
-<p>
-
-CareerPilot AI is an AI-powered recruitment platform that connects Candidates, HRs, and Startups on a single platform. It allows users to search and apply for jobs and internships while helping recruiters manage job postings, applications, interviews, support tickets, and recruitment activities through an interactive dashboard. The project focuses on simplifying the recruitment process with a modern user-friendly interface.
-
-</p>
-
-<div class="tech-stack">
-
-<span>HTML5</span>
-
-<span>CSS3</span>
-
-<span>JavaScript</span>
-
-<span>Firebase</span>
-
-<span>AI</span>
-
-<span>Machine Learning</span>
-
-</div>
-
-<div class="project-buttons">
-
-<a href="#"
-class="primary-btn disabled">
-
-<i class="fa-solid fa-clock"></i>
-
-Coming Soon
-
-</a>
-
-<a href="https://github.com/bargavasantosh1-svg/AI-Vacancy-Prediction-System"
-target="_blank"
-class="secondary-btn">
-
-<i class="fab fa-github"></i>
-
-GitHub
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-
-
-
-
-<!-- ===========================
-        GAMING PROJECTS
-=========================== -->
-
-<div class="project-content" id="gaming">
-
-    <div class="project-grid">
-
-        <!-- ==========================
-             Bird Escape
-        =========================== -->
-
-        <div class="project-card">
-
-            <i class="fa-solid fa-dove"></i>
-
-            <span class="project-tag completed">
-                ✅ Completed
-            </span>
-
-            <h3>
-                Bird Escape
-            </h3>
-
-            <p>
-                Bird Escape is a 2D endless arcade game developed using Unity and C#. Players control a bird, avoid randomly generated obstacles, survive as long as possible, and achieve the highest score. The game features smooth gameplay, score tracking, high-score saving, and a complete game over system.
-            </p>
-
-            <div class="tech-stack">
-                <span>Unity</span>
-                <span>C#</span>
-                <span>2D</span>
-                <span>PlayerPrefs</span>
-            </div>
-
-            <div class="project-buttons">
-
-                <a href="https://github.com/bargavasantosh1-svg/Bird-Escape"
-                   target="_blank"
-                   class="project-btn github-btn">
-
-                    <i class="fa-brands fa-github"></i>
-                    GitHub
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- ==========================
-             The Endless Path
-        =========================== -->
-
-        <div class="project-card">
-
-            <i class="fa-solid fa-train"></i>
-
-            <span class="project-tag progress">
-                🚧 In Progress
-            </span>
-
-            <h3>
-                The Endless Path
-            </h3>
-
-            <p>
-                The Endless Path is a 3D endless runner game currently under development in Unity. Players run through a forest environment, jump over logs, avoid rocks, collect coins, and survive as long as possible. The project focuses on endless gameplay and procedural obstacle generation.
-            </p>
-
-            <div class="tech-stack">
-                <span>Unity</span>
-                <span>C#</span>
-                <span>3D</span>
-                <span>Procedural Generation</span>
-            </div>
-
-            <div class="project-buttons">
-
-                <a href="YOUR_GITHUB_LINK"
-                   target="_blank"
-                   class="project-btn github-btn">
-
-                    <i class="fa-brands fa-github"></i>
-                    GitHub
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-        <!-- ==========================================
-                    ACHIEVEMENTS
-    =========================================== -->
-
-   <section id="achievements">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>ACHIEVEMENTS</span>
-
-            <h2>Hackathons & Milestones</h2>
-
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>
-                        HackWithAI
-                    </h3>
-
-                    <h4>
-                        Telangana's Largest 24-Hour Offline AI Hackathon
-                    </h4>
-
-                    <p>
-                        KLH University, Bachupally
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>
-                        VJ Hackathon 2025
-                    </h3>
-
-                    <h4>
-                        VNR Vignana Jyothi Institute of Engineering &
-                        Technology
-                    </h4>
-
-                </div>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>
-                        VibeathonX 2025
-                    </h3>
-
-                    <h4>
-                        Chaitanya Bharathi Institute of Technology
-                    </h4>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ==========================================
-                TECHNICAL ACHIEVEMENTS
-=========================================== -->
-<section id="technical-achievements">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>TECHNICAL ACHIEVEMENTS</span>
-
-            <h2>
-                Software & Game Development
-            </h2>
-
-        </div>
-
-        <div class="technical-grid">
-
-            <!-- SOFTWARE -->
-
-            <div class="technical-card">
-
-                <div class="technical-icon">
-                    💻
-                </div>
-
-                <h3>
-                    Software Development
-                </h3>
-
-                <ul>
-
-                    <li>Developed AI-Based Vacancy Prediction System.</li>
-
-                    <li>Built Full Stack Recruitment Platform.</li>
-
-                    <li>Integrated Artificial Intelligence & Machine Learning.</li>
-
-                    <li>Published Software Project on GitHub.</li>
-
-                    <li>Completed Multiple Software Certifications.</li>
-
-                    <li>Continuously Learning AI, ML & Full Stack Development.</li>
-
-                </ul>
-
-            </div>
-
-            <!-- GAME -->
-
-            <div class="technical-card">
-
-                <div class="technical-icon">
-                    🎮
-                </div>
-
-                <h3>
-                    Game Development
-                </h3>
-
-                <ul>
-
-                    <li>Developed Multiple Unity Game Projects.</li>
-
-                    <li>Built Complete 2D & 3D Unity Games.</li>
-
-                    <li>Published Game Projects on GitHub.</li>
-
-                    <li>Learning Game QA Methodologies.</li>
-
-                    <li>Exploring Unity & Unreal Engine.</li>
-
-                    <li>Building Professional Game Development Portfolio.</li>
-
-                </ul>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ==========================================
-                CERTIFICATES
-=========================================== -->
-
-<section id="certificates">
-
-<div class="container">
-
-
-<div class="section-title">
-
-<span>CERTIFICATES</span>
-
-<h2>
-Certifications
-</h2>
-
-</div>
-
-
-
-
-<!-- CERTIFICATE BUTTONS -->
-
-<div class="certificate-tabs">
-
-
-<button class="certificate-btn"
-onclick="showCertificates('software-certificates', this)">
-
-Software Development
-
-</button>
-
-
-
-<button class="certificate-btn"
-onclick="showCertificates('game-certificates', this)">
-
-Game Development
-
-</button>
-
-
-</div>
-
-
-
-
-
-<!-- SOFTWARE CERTIFICATES -->
-
-<!-- SOFTWARE CERTIFICATES -->
-
-<div class="certificate-content"
-id="software-certificates">
-
-
-<div class="certificate-grid">
-
-
-<!-- CERTIFICATE 1 -->
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>C for Beginners</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/C for beginners.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Data Visualisation using Python</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Data Visualisation using Python.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Data Visualization using Python (GL)</h3>
-
-<p>Great Learning</p>
-
-<a href="certificates/software/data visualization using python (GREAT LERARNING).pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Ethical AI</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Ethical AI.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Exploratory Data Analysis</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Exploratory Data Analysis.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Explore Machine Learning using Python</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Explore Machine Learning using Python.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Introduction to Artificial Intelligence</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Introduction to Arti cial Intelligence.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Introduction to Data Science</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Introduction to Data Science infosys.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Introduction to Deep Learning</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Introduction to Deep Learning infosys.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Introduction to Natural Language Processing</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Introduction to Natural Language Processing infosys.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Introduction to OpenAI GPT Models</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Introduction to OpenAI GPT Models.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Java Essentials</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Java Essentials.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Java for Beginners</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Java for Beginners infosys.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Java Programming (GL)</h3>
-
-<p>Great Learning</p>
-
-<a href="certificates/software/java programming (GREAT LERARNING).pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Python for Data Science (GL)</h3>
-
-<p>Great Learning</p>
-
-<a href="certificates/software/python for data science (GREAT LERARNING).pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Python for Data Science</h3>
-
-<p>Certificate</p>
-
-<a href="certificates/software/Python for Data Science.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-
-<div class="certificate-card">
-
-<i class="fa-solid fa-certificate"></i>
-
-<h3>Python Fundamentals for Beginners (GL)</h3>
-
-<p>Great Learning</p>
-
-<a href="certificates/software/python fundamentals for beginners (GREAT LERARNING).pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-
-
-</div>
-
-
-</div>
-<!-- ==========================
-     GAME DEVELOPMENT CERTIFICATES
-========================== -->
-<div class="certificate-content" id="game-certificates">
-
-<div class="certificate-grid">
-
-<!-- Certificate 1 -->
-<div class="certificate-card">
-
-<i class="fa-solid fa-gamepad"></i>
-
-<h3>Introduction to Software Testing</h3>
-
-<p>Game QA</p>
-
-<a href="certificates/gamedev/Introduction%20to%20Software%20Testing.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-<!-- Certificate 2 -->
-<div class="certificate-card">
-
-<i class="fa-solid fa-gamepad"></i>
-
-<h3>2D Game Programming in Unity</h3>
-
-<p>Unity</p>
-
-<a href="certificates/gamedev/2D%20Game%20Programming%20in%20Unity.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-<!-- Certificate 3 -->
-<div class="certificate-card">
-
-<i class="fa-solid fa-gamepad"></i>
-
-<h3>Android Game Development</h3>
-
-<p>Game Development</p>
-
-<a href="certificates/gamedev/Android%20Game%20Development%20for%20Beginners.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-<!-- Certificate 4 -->
-<div class="certificate-card">
-
-<i class="fa-solid fa-gamepad"></i>
-
-<h3>Free Automation Testing</h3>
-
-<p>Software Testing</p>
-
-<a href="certificates/gamedev/Free%20Automation%20-%20Testing%20for%20Beginners.pdf" target="_blank">
-View Certificate
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-
-</section><section id="certificates">
-    <!-- ==========================================
-                    RESUME
-========================================== -->
-
-<section id="resume">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>RESUME</span>
-
-            <h2>
-
-                My Resume
-
-            </h2>
-
-            <p>
-
-                View my professional resumes showcasing my skills, projects, certifications, and experience.
-
-            </p>
-
-        </div>
-
-
-        <div class="certificate-grid">
-
-
-            <!-- Resume 1 -->
-
-            <div class="certificate-card">
-
-                <i class="fa-solid fa-file-lines"></i>
-
-                <h3>
-
-                    Software Resume
-
-                </h3>
-
-                <p>
-
-                    Software Development Resume
-
-                </p>
-
-                <a href="resumes/software/Bargav ResumeS.pdf"
-                   target="_blank">
-
-                    View Resume
-
-                </a>
-
-            </div>
-
-
-
-            <!-- Resume 2 -->
-
-            <div class="certificate-card">
-
-                <i class="fa-solid fa-file-lines"></i>
-
-                <h3>
-
-                    GameDev Resume
-
-                </h3>
-
-                <p>
-
-                    Game Development Resume
-
-                </p>
-
-                <a href="resumes/gamedev/Bargav ResumeG.pdf"
-   target="_blank">
-    View Resume
-</a>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ==========================================
-                    CONTACT
-========================================== -->
-
-<section id="contact">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>CONTACT</span>
-
-            <h2>
-
-                Let's Connect
-
-
-        </div>
-
-
-        <div class="contact-wrapper">
-
-
-            <div class="contact-info">
-
-
-                <!-- Location -->
-
-                <div class="contact-card">
-
-                    <i class="fa-solid fa-location-dot"></i>
-
-                    <h3>
-
-                        Location
-
-                    </h3>
-
-                    <p>
-
-                        Telangana, India
-
-                    </p>
-
-                </div>
-
-
-
-                <!-- Email -->
-
-                <div class="contact-card">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    <h3>
-
-                        Email
-
-                    </h3>
-
-                    <a href="mailto:bargavasantosh1@gmail.com">
-
-                        bargavasantosh1@gmail.com
-
-                    </a>
-
-                </div>
-
-
-
-                <!-- Phone -->
-
-                <div class="contact-card">
-
-                    <i class="fa-solid fa-phone"></i>
-
-                    <h3>
-
-                        Phone
-
-                    </h3>
-
-                    <a href="tel:+919063357541">
-
-                        +91 9063357541
-
-                    </a>
-
-                </div>
-
-
-            </div>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
-
-    <footer>
-
-        <div class="container">
-
-            <div class="footer-content">
-
-                <div class="footer-logo">
-
-                    <h2>
-
-                        KB
-
+                    <div class="hero-intro">HELLO, I'M</div>
+
+                    <h1 class="hero-title">
+                        Kandregula
+                        <span>Bargava<span class="accent">.</span></span>
+                    </h1>
+
+                    <h2 class="hero-role" id="heroRole">
+                        Software &amp; AI Developer
                     </h2>
 
-                    <p>
-
-                        Software Developer • Game Developer
-
+                    <p class="hero-description" id="heroDescription">
+                        Building intelligent software, AI-powered applications and meaningful digital experiences.
                     </p>
 
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore my work <span>↗</span>
+                        </a>
+                        <a href="#resume" class="btn btn-secondary">
+                            View resume
+                        </a>
+                    </div>
                 </div>
 
-               <div class="footer-social">
+                <div class="scene-label">
+                    <span class="small-dot"></span>
+                    <span id="sceneLabel">01 / SOFTWARE &amp; AI</span>
+                </div>
 
-    <a href="https://github.com/bargavasantosh1-svg" target="_blank">
-        <i class="fab fa-github"></i>
-    </a>
+                <a href="#about" class="scroll-indicator">
+                    <span class="scroll-line"></span>
+                    SCROLL TO EXPLORE
+                </a>
+            </div>
+        </section>
 
-    <a href="https://linkedin.com/in/kandregula-bargava/" target="_blank">
-        <i class="fab fa-linkedin"></i>
-    </a>
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">01 / INTRODUCTION</span>
+                    <h2>Beyond the <span>code.</span></h2>
+                </div>
 
-                    <a href="tel:+919063357541">
+                <div class="about-grid">
+                    <div class="about-main panel reveal">
+                        <div class="about-copy">
+                            <span class="panel-label">ABOUT ME</span>
+                            <h3 id="aboutTitle">Building intelligent solutions.</h3>
+                            <p id="aboutDescription">
+                                I'm a final-year B.Tech student specializing in Artificial Intelligence and Data Science, passionate about software development and building intelligent applications.
+                            </p>
+                        </div>
 
-                        <i class="fa-solid fa-phone"></i>
+                        <div class="about-visual" aria-hidden="true">
+                            <svg class="neural-visual" viewBox="0 0 320 280" fill="none">
+                                <g class="neural-connections" stroke="currentColor" stroke-width="1.2" opacity=".4">
+                                    <path d="M40 60 L145 35 M40 60 L145 105 M40 60 L145 175 M40 60 L145 245"/>
+                                    <path d="M40 140 L145 35 M40 140 L145 105 M40 140 L145 175 M40 140 L145 245"/>
+                                    <path d="M40 220 L145 35 M40 220 L145 105 M40 220 L145 175 M40 220 L145 245"/>
+                                    <path d="M145 35 L270 95 M145 35 L270 185 M145 105 L270 95 M145 105 L270 185"/>
+                                    <path d="M145 175 L270 95 M145 175 L270 185 M145 245 L270 95 M145 245 L270 185"/>
+                                </g>
 
+                                <g class="neural-nodes" fill="currentColor">
+                                    <circle cx="40" cy="60" r="7"/>
+                                    <circle cx="40" cy="140" r="7"/>
+                                    <circle cx="40" cy="220" r="7"/>
+                                    <circle cx="145" cy="35" r="8"/>
+                                    <circle cx="145" cy="105" r="8"/>
+                                    <circle cx="145" cy="175" r="8"/>
+                                    <circle cx="145" cy="245" r="8"/>
+                                    <circle cx="270" cy="95" r="10"/>
+                                    <circle cx="270" cy="185" r="10"/>
+                                </g>
+
+                                <g fill="currentColor">
+                                    <circle r="3">
+                                        <animateMotion dur="2.5s" repeatCount="indefinite" path="M40 60 L145 105 L270 95"/>
+                                    </circle>
+                                    <circle r="3">
+                                        <animateMotion dur="3s" repeatCount="indefinite" path="M40 140 L145 175 L270 185"/>
+                                    </circle>
+                                    <circle r="3">
+                                        <animateMotion dur="3.5s" repeatCount="indefinite" path="M40 220 L145 245 L270 95"/>
+                                    </circle>
+                                </g>
+                            </svg>
+
+                            <svg class="controller-visual" viewBox="0 0 320 280" fill="none">
+                                <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M91 75 C62 75 48 97 39 132 L25 190 C18 221 44 239 65 218 L111 177 H209 L255 218 C276 239 302 221 295 190 L281 132 C272 97 258 75 229 75 Z" fill="currentColor" fill-opacity=".07"/>
+                                    <path d="M91 75 V62 H130 V75 M190 75 V62 H229 V75"/>
+                                    <path d="M77 108 H91 V124 H107 V138 H91 V154 H77 V138 H61 V124 H77 Z" fill="currentColor" fill-opacity=".2"/>
+                                    <circle cx="236" cy="111" r="7"/>
+                                    <circle cx="254" cy="130" r="7"/>
+                                    <circle cx="236" cy="149" r="7"/>
+                                    <circle cx="218" cy="130" r="7"/>
+                                    <circle cx="125" cy="155" r="17"/>
+                                    <circle cx="195" cy="155" r="17"/>
+                                    <circle cx="125" cy="155" r="10" fill="currentColor" fill-opacity=".2"/>
+                                    <circle cx="195" cy="155" r="10" fill="currentColor" fill-opacity=".2"/>
+                                    <path d="M145 112 H153 M167 112 H175"/>
+                                    <path d="M150 90 H170"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-section">
+                    <div class="education-heading reveal">
+                        <span class="panel-label">EDUCATION</span>
+                        <h3>Academic background.</h3>
+                    </div>
+
+                    <div class="education-chain">
+                        <article class="education-item reveal">
+                            <div class="education-node">01</div>
+                            <div class="education-card panel">
+                                <span class="education-date">2021</span>
+                                <h3>Secondary School Certificate</h3>
+                                <h4>10th Standard</h4>
+                                <p>Bhashyam High School</p>
+                                <span class="education-status">Completed</span>
+                            </div>
+                        </article>
+
+                        <article class="education-item reveal">
+                            <div class="education-node">02</div>
+                            <div class="education-card panel">
+                                <span class="education-date">2021 — 2023</span>
+                                <h3>Intermediate</h3>
+                                <h4>Mathematics, Physics &amp; Chemistry</h4>
+                                <p>Vaaradhi Vidyapeeth Junior College</p>
+                                <span class="education-status">Completed</span>
+                            </div>
+                        </article>
+
+                        <article class="education-item reveal">
+                            <div class="education-node">03</div>
+                            <div class="education-card panel">
+                                <span class="education-date">2023 — 2027</span>
+                                <h3>Bachelor of Technology</h3>
+                                <h4>Artificial Intelligence &amp; Data Science</h4>
+                                <p>Vignan Institute of Technology and Science</p>
+                                <span class="education-status">Currently Pursuing</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">02 / SELECTED WORK</span>
+                    <h2>Ideas into <span>reality.</span></h2>
+                    <p id="projectDescription">A collection of my software and AI projects.</p>
+                </div>
+
+                <div class="section-meta reveal">
+                    <span id="projectCategory">SOFTWARE &amp; AI PROJECTS</span>
+                    <span id="projectCount">05 / PROJECTS</span>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">03 / CAPABILITIES</span>
+                    <h2>My technical <span>toolkit.</span></h2>
+                    <p>Technologies, tools and professional skills developed through hands-on experience and continuous learning.</p>
+                </div>
+
+                <div class="skills-grid" id="skillsGrid"></div>
+            </div>
+        </section>
+
+        <section class="section" id="certificates">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">04 / LEARNING</span>
+                    <h2>Knowledge in <span>action.</span></h2>
+                    <p id="certificateDescription">Software and AI certifications.</p>
+                </div>
+
+                <div class="certificates-grid" id="certificatesGrid"></div>
+            </div>
+        </section>
+
+        <section class="section" id="resume">
+            <div class="container">
+                <div class="resume-panel panel reveal">
+                    <div class="resume-content">
+                        <span class="eyebrow">05 / PROFESSIONAL PROFILE</span>
+                        <h2 id="resumeTitle">Software &amp; AI <span>Resume.</span></h2>
+                        <p id="resumeDescription">
+                            Explore my education, technical skills, projects and professional experience.
+                        </p>
+                        <div class="resume-actions" id="resumeActions">
+                            <a class="btn btn-primary" href="resumes/software/Kandregula_Bargava_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                                View resume ↗
+                            </a>
+                            <a class="btn btn-secondary" href="resumes/software/Kandregula_Bargava_Resume.pdf" download>
+                                Download PDF ↓
+                            </a>
+                        </div>
+                    </div>
+
+                    <a class="resume-art" id="resumeArtLink"
+                       href="resumes/software/Kandregula_Bargava_Resume.pdf"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="View resume PDF">
+                        <div class="document-art">
+                            <div class="document-top">KB.</div>
+                            <div class="document-line long"></div>
+                            <div class="document-line"></div>
+                            <div class="document-line short"></div>
+                            <div class="document-divider"></div>
+                            <div class="document-line long"></div>
+                            <div class="document-line"></div>
+                            <div class="document-line short"></div>
+                            <span class="document-pdf">PDF</span>
+                        </div>
                     </a>
-
                 </div>
-
             </div>
+        </section>
 
-            <div class="footer-bottom">
+        <section class="section connect-section" id="connect">
+            <div class="container reveal">
+                <span class="eyebrow">06 / GET IN TOUCH</span>
+                <h2>Let's build something<br><span>meaningful.</span></h2>
+                <p>Open to opportunities, collaborations and interesting conversations.</p>
 
-                <p>
-
-                    © 2026 Kandregula Bargava.
-                    All Rights Reserved.
-
-                </p>
-
-                <p>
-
-                    Designed & Developed by
-                    <strong>Kandregula Bargava</strong>
-
-                </p>
-
+                <div class="social-links" id="socialLinks">
+                    <a href="mailto:bargavasantosh1@gmail.com">Email ↗</a>
+                    <a href="https://www.linkedin.com/in/kandregula-bargava" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/bargavasantosh1-svg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
             </div>
+        </section>
+    </main>
 
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a href="#home" class="logo">KB<span>.</span></a>
+                <p>Designed with curiosity and purpose.</p>
+            </div>
+            <span>© <span id="year"></span> Kandregula Bargava</span>
+            <a href="#home" class="back-top">Back to top ↑</a>
         </div>
-
     </footer>
 
-    <!-- ==========================================
-                JAVASCRIPT
-    =========================================== -->
+    <dialog id="pdfDialog" class="pdf-dialog">
+        <div class="pdf-header">
+            <h3 id="pdfTitle">Document</h3>
+            <button id="closePdf" aria-label="Close document">✕</button>
+        </div>
+        <iframe id="pdfFrame" title="PDF document preview"></iframe>
+    </dialog>
 
-    <script src="script.js"></script>
-    <script>
-
-function showProjects(type){
-
-
-    let software = document.getElementById("software");
-
-    let gaming = document.getElementById("gaming");
-
-
-    if(type === "software"){
-
-        software.classList.add("active");
-
-        gaming.classList.remove("active");
-
-    }
-
-
-    else if(type === "gaming"){
-
-        gaming.classList.add("active");
-
-        software.classList.remove("active");
-
-    }
-
-
-}
-
-</script>
-
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script defer src="script.js"></script>
 </body>
-
 </html>
